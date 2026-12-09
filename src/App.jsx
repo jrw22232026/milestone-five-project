@@ -4,6 +4,8 @@ since "use State" is already imported here, I need to ensure that I import the c
 
 define my "constant" variables, which will be heads and tails 
 
+make sure that I link my react component file to this parent file 
+
 */
 
 
