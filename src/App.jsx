@@ -1,3 +1,13 @@
+
+/* Pseudo Code & Planning
+since "use State" is already imported here, I need to ensure that I import the child components that I create, and this file 
+
+define my "constant" variables, which will be heads and tails 
+
+*/
+
+
+
 import { useState } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
