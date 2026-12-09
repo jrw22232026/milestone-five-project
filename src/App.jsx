@@ -6,6 +6,8 @@ define my "constant" variables, which will be heads and tails
 
 make sure that I link my react component file to this parent file 
 
+don't forget to merge this new branch into main 
+
 */
 
 
