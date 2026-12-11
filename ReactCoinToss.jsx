@@ -11,4 +11,4 @@ function ReactCoinToss([ currentSide, selectedCall, onToss ]) {
     )
 }
 
-export default ; 
+export default ReactCoinToss; 
