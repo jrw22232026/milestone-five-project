@@ -5,7 +5,7 @@ function ReactCoinToss([ currentSide, selectedCall, onToss ]) {
         <p>Your call: {selectedCall}</p>
         <p>Result: {currentSide ?? 'Not flipped yet'}</p>'
         <button type="button" onClick={onFlip}>
-            Flip Coin 
+            Toss Coin 
             </button>
          </div>
     )
