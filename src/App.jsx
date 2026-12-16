@@ -10,6 +10,7 @@ import './App.css'
 import ReactCoinToss from './ReactCoinToss';
 
 function App() {
+  const [selectedCall, setSelectedCall] = useState('Heads'); 
   const [count, setCount] = useState(0)
 
   const handle TossCoin = () => {
