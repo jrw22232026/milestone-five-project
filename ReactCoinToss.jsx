@@ -12,3 +12,4 @@ function ReactCoinToss([ currentSide, selectedCall, onToss ]) {
 }
 
 export default ReactCoinToss; 
+
