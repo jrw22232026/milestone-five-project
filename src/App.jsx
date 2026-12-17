@@ -12,8 +12,7 @@ import ReactCoinToss from './ReactCoinToss';
 function App() {
   const [selectedCall, setSelectedCall] = useState('Heads'); 
   const [currentSide, setCurrentSide] = useState(null); 
-  const [count, setCount] = useState(0)
-
+ 
 
   const handle TossCoin = () => {
     const side = ['Heads', 'Tails'];
