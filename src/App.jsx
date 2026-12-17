@@ -1,3 +1,17 @@
+
+/* Pseudo Code & Planning
+since "use State" is already imported here, I need to ensure that I import the child components that I create, and this file 
+
+define my "constant" variables, which will be heads and tails 
+
+make sure that I link my react component file to this parent file 
+
+don't forget to merge this new branch into main 
+
+*/
+
+
+
 import { useState } from 'react'
 
 /* import heroImg from './assets/hero.png' */
