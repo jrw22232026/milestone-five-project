@@ -19,6 +19,15 @@ function App() {
     const randomSide = sides[Math.floor(Math.random() * sides.length)];
       setCurrentSide(randomSide);
   };
+
+  return (
+    <main>
+      <h1> Coin Toss Game </h1>
+       <ReactCoinToss
+        currentSide={currentSide}
+    </main>
+
+  );
 }
   /* I'll use math.random because I want the game to be randomized, and I'll use sides.length because the randomized numbers need to be one of only two options, and I'll use math.floor to ensure that the two options are rounded, whole numbers */ 
 
