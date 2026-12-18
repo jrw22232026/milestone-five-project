@@ -5,9 +5,14 @@ functions here. I need one to facilitate the end user-initiated actions, and the
 export function GameSetup({ selectedCall, onSelectCall }) {
     return (
         <section className="card">
+            <h2>Game Setup</h2>
+               <fieldset>
+                <legend>Choose Heada or Tails</legend>
+                <div className="row">
+                    
+                </div>
+               </fieldset>
 
-
-            
         </section>
     )
 }
