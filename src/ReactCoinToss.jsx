@@ -9,10 +9,20 @@ export function GameSetup({ selectedCall, onSelectCall }) {
                <fieldset>
                 <legend>Choose Heada or Tails</legend>
                 <div className="row">
+                    <label>
+                        <input
+                        type="radio"
+                        name="coin-call"
+                        value="Heads"
+                        checked={selectedCall === 'Heads'}
+                        onChange={(). => onSelectCall('Heads')}
+                            />
+                            Heads
                     
+                    </label>
                 </div>
                </fieldset>
 
         </section>
-    )
+    );
 }
