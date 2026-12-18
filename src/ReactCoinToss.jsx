@@ -34,3 +34,16 @@ export function GameSetup({ selectedCall, onSelectCall }) {
         </section>
     );
 }
+
+export function ReactCoinToss({
+   selectedCall,
+   currentSide,
+   lastOutcome,
+   wins, 
+   losses,
+   totalFlips,
+   onToss,
+   onReset,
+
+
+})
