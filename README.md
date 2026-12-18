@@ -16,3 +16,7 @@ To implement accessibility standards, I've incorporated a responsive layout in l
 
 #How to Run This Game Locally: 
 
+1. Clone the repository and open the project folder
+2. Install the dependencies - because this Game uses React, some additional tools will need to be installed:
+   ```bash 
+   npm Install
