@@ -27,10 +27,10 @@ export function GameSetup({ selectedCall, onSelectCall }) {
                           value="Tails"
                           checked={selectedCall === 'Tails'}
                           />
+                          Tails
                     </label>
                 </div>
                </fieldset>
-
         </section>
     );
 }
