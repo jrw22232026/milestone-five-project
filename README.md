@@ -20,3 +20,5 @@ To implement accessibility standards, I've incorporated a responsive layout in l
 2. Install the dependencies - because this Game uses React, some additional tools will need to be installed:
    ```bash 
    npm Install
+
+To run/test/oreview the game, run the following terminal command: npm run dev
