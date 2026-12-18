@@ -18,7 +18,15 @@ export function GameSetup({ selectedCall, onSelectCall }) {
                         onChange={(). => onSelectCall('Heads')}
                             />
                             Heads
-                    
+                    </label>
+
+                    <label>
+                        <input 
+                          type="radio"
+                          name="coin-call"
+                          value="Tails"
+                          checked={selectedCall === 'Tails'}
+                          />
                     </label>
                 </div>
                </fieldset>
