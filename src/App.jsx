@@ -25,7 +25,8 @@ function App() {
   const [wins, setWins] = useState(0);
   const [losses, setLosses] = useState(0);
  
-  const 4
+  const totalFlips = wins + losses;
+  
   const handle TossCoin = () => {
     const side = ['Heads', 'Tails'];
     const randomSide = sides[Math.floor(Math.random() * sides.length)];
