@@ -53,7 +53,7 @@ export function ReactCoinToss({
     {currentSide ? currentSide[0] : '?'}
     </div>
 
-<div>className="stats"</divs>
+<divclassName="stats">
       <div className="row">
 
       </div>
