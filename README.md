@@ -11,4 +11,8 @@ To implement accessibility standards, I've incorporated a responsive layout in l
 
 1. /App.jsx in src folder - Parent react component storing game use state and passing props from the child component 
 2. /ReactCoinToss.jsx - Contains two child components 
-3. /GameSetup - 
+3. /GameSetup - receives' user's interactive "heads" or "tails" call and epxorts it to the parent component
+4. /ReactCoinToss - updates the "display" features (coin toss results, score counters, button "onClick" activity, etc.)
+
+"How to Run This Game Locally: 
+
