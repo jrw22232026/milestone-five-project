@@ -49,11 +49,14 @@ export function ReactCoinToss({
     <section className="card center">
       <h2>Toss Area</h2>
 
-<divclassName="coin" aria-hidden="true">
+<div className="coin" aria-hidden="true">
     {currentSide ? currentSide[0] : '?'}
     </div>
-
-<divclassName="stats">
+<div aria-live="polite">
+    <p>Your call: {selectedCall}</p>
+    <p>Result: {currentSide ? currentSide[0] : '?'}</p>
+    
+<div className="stats">
       <div className="row">
 
       </div>
