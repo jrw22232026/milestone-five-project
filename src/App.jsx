@@ -32,6 +32,24 @@ function handleTossCoin() {
   const sides = [Heads, Tails];
   const randomIndex = Math.Floor(Math.random() * sides.length);
   const result = side[randomIndex];
+
+      setCurrentSide(result);
+
+    if (result === selectedCall) {
+      setWins(wins + 1);
+      setLastOutcome('win');
+    } else {
+      setLosses(losses + 1);
+      setLastOutcome('loss');
+    }
+  }
+
+
+
+
+
+
+
 }
   return (
     <main>
