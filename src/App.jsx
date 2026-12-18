@@ -13,14 +13,9 @@ don't forget to merge this new branch into main
 
 
 import { useState } from 'react';
-
-/* import heroImg from './assets/hero.png' */
-/* import reactLogo from './assets/react.svg' */
-/* import viteLogo from './assets/vite.svg' */
+import {GameSetup, ReactCoinToss, Scoreboard}
+from './ReactCoinToss.jsx';
 import './App.css';
-
-
-
 import ReactCoinToss from './ReactCoinToss';
 
 function App() {
