@@ -15,7 +15,7 @@ export function GameSetup({ selectedCall, onSelectCall }) {
                         name="coin-call"
                         value="Heads"
                         checked={selectedCall === 'Heads'}
-                        onChange={(). => onSelectCall('Heads')}
+                        onChange={() => onSelectCall('Heads')}
                             />
                             Heads
                     </label>
