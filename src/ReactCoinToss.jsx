@@ -47,8 +47,7 @@ export function ReactCoinToss({
 }) {
     return (
     <section className="card center">
-        
-    </section>
-    )
 
-})
+    </section>
+    );
+    
