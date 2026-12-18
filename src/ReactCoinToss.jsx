@@ -64,10 +64,15 @@ export function ReactCoinToss({
     <p>Losses: <strong>{losses}</strong></p>
     <p>Total Flips: <strong>{totalFlips}</strong></p>
     </div>
-    
-      <div className="row">
 
+      <div className="row">
+        <button type="button" onClick={onToss}>
+            Toss Coin
+        </button>
+      <button type="button" onClick={onReset}>
+        Reset Game
+      </button>
       </div>
     </section>
-    ):
+    );
 }
