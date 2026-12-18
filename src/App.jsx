@@ -13,10 +13,10 @@ don't forget to merge this new branch into main
 
 
 import { useState } from 'react';
-import {GameSetup, ReactCoinToss, Scoreboard}
+import {GameSetup, ReactCoinToss}
 from './ReactCoinToss.jsx';
 import './App.css';
-import ReactCoinToss from './ReactCoinToss';
+
 
 function App() {
   const [selectedCall, setSelectedCall] = useState('Heads'); 
