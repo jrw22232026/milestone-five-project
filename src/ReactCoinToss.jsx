@@ -1,15 +1,13 @@
 
-function ReactCoinToss([ currentSide, selectedCall, onToss ]) {
+/* I need to add the child components that I'm passing through the parent code, so I will write my  "Game Setup" and "React Toin Coss" 
+functions here. I need one to facilitate the end user-initiated actions, and the other to run the computer-generated actions/response. Because I'm using React instead of DOM, my code will have html-like syntax. I will also need to ensure that I export these child components to the parent component react file (App.jsx) */
+
+export function GameSetup({ selectedCall, onSelectCall }) {
     return (
-        <div className="coin-toss">
-        <p>Your call: {selectedCall}</p>
-        <p>Result: {currentSide ?? 'Not flipped yet'}</p>'
-        <button type="button" onClick={onFlip}>
-            Toss Coin 
-            </button>
-         </div>
+        <section className="card">
+
+
+            
+        </section>
     )
 }
-
-export default ReactCoinToss; 
-
