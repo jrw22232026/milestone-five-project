@@ -54,7 +54,8 @@ export function ReactCoinToss({
     </div>
 <div aria-live="polite">
     <p>Your call: {selectedCall}</p>
-    <p>Result: {currentSide ? currentSide[0] : '?'}</p>
+    <p>Result: {currentSide ? currentSide : 'Not flipped yet'?'}</p>
+    
     
 <div className="stats">
       <div className="row">
