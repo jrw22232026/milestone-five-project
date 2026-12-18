@@ -26,13 +26,13 @@ function App() {
   const [losses, setLosses] = useState(0);
  
   const totalFlips = wins + losses;
-  
-  const handle TossCoin = () => {
-    const side = ['Heads', 'Tails'];
-    const randomSide = sides[Math.floor(Math.random() * sides.length)];
-      setCurrentSide(randomSide);
-  };
 
+
+  };
+function handleTossCoin() {
+  const sides = [Heads, Tails];
+  const randomIndex = Math.Floor(Math.random() * sides.length);
+}
   return (
     <main>
       <h1> Coin Toss Game </h1>
