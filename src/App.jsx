@@ -24,11 +24,8 @@ function App() {
   const [lastOutcome, setLastOutcome] = useState('');
   const [wins, setWins] = useState(0);
   const [losses, setLosses] = useState(0);
-  const [streak, setStreak] = useState(0);
-  const [errorMessage, setErrorMessage] = useState('');
-  const [tossHistory, setTossHistory] = useState([])
  
-
+  const 4
   const handle TossCoin = () => {
     const side = ['Heads', 'Tails'];
     const randomSide = sides[Math.floor(Math.random() * sides.length)];
