@@ -14,5 +14,5 @@ To implement accessibility standards, I've incorporated a responsive layout in l
 3. /GameSetup - receives' user's interactive "heads" or "tails" call and epxorts it to the parent component
 4. /ReactCoinToss - updates the "display" features (coin toss results, score counters, button "onClick" activity, etc.)
 
-"How to Run This Game Locally: 
+#How to Run This Game Locally: 
 
