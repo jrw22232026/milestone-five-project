@@ -83,3 +83,20 @@ input:focus-visible {
   outline: 3px solid #3b4cca;
   outline-offset: 2px;
 }
+.win,
+.loss {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.win {
+  background: #e6f6ec;
+  color: #166534;
+}
+
+.loss {
+  background: #fdecec;
+  color: #991b1b;
+}
