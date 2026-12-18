@@ -13,14 +13,43 @@ don't forget to merge this new branch into main
 
 
 import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
+
+/* import heroImg from './assets/hero.png' */
+/* import reactLogo from './assets/react.svg' */
+/* import viteLogo from './assets/vite.svg' */
 import './App.css'
 
-function App() {
-  const [count, setCount] = useState(0)
 
+
+import ReactCoinToss from './ReactCoinToss';
+
+function App() {
+  const [selectedCall, setSelectedCall] = useState('Heads'); 
+  const [currentSide, setCurrentSide] = useState(null); 
+ 
+
+  const handle TossCoin = () => {
+    const side = ['Heads', 'Tails'];
+    const randomSide = sides[Math.floor(Math.random() * sides.length)];
+      setCurrentSide(randomSide);
+  };
+
+  return (
+    <main>
+      <h1> Coin Toss Game </h1>
+       <ReactCoinToss
+        currentSide={currentSide}
+        selectedCall={selectedCall}
+        onToss={handleFlipCoin}
+        />
+    </main>
+  );
+}
+  /* I'll use math.random because I want the game to be randomized, and I'll use sides.length because the randomized numbers need to be one of only two options, and I'll use math.floor to ensure that the two options are rounded, whole numbers */ 
+
+  /* I'll define a variable that has heads and tails as an array, and I'll use const because "heads or tails" won't change */
+
+  /* I'm setting the current state of which side the coin is on as part of myUseState hook
   return (
     <>
       <section id="center">
@@ -131,6 +160,6 @@ function App() {
       <section id="spacer"></section>
     </>
   )
-}
+} */
 
-export default App
+export default App;
