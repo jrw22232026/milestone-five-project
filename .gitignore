@@ -7,6 +7,7 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+#Pseudo Code: I'm adding these to ignore npm and vite-installed/output tools so that my files are smaller for my GitHub repo 
 node_modules
 dist
 dist-ssr
