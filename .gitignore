@@ -12,6 +12,11 @@ dist
 dist-ssr
 *.local
 
+# Pseudo Code: I'm adding these .env files to hide sensitive information contained in the files from being publicly visible on GitHub
+.env
+.env.*
+!.env.example
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
