@@ -59,10 +59,12 @@ export function ReactCoinToss({
     {lastOutcome === 'loss' && <p className="loss">Sorry, you didn't win this time.</p>}
     </div>
 
-    
 <div className="stats">
-    <p></p>
+    <p>Wins: <strong>{wins}</strong></p>
+    <p>Losses: <strong>{losses}</strong></p>
+    <p>Total Flips: <strong>{totalFlips}</strong></p>
     </div>
+    
       <div className="row">
 
       </div>
