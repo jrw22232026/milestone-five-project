@@ -48,6 +48,7 @@ export function ReactCoinToss({
     return (
     <section className="card center">
       <h2>Toss Area</h2>
+<divclassName="coin" aria-hidden="true">
 <divs>className="stats"</divs>
       <div className="row">
 
