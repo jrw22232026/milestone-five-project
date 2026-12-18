@@ -16,3 +16,22 @@ h2,
 p {
   margin: 0 0 6px;
 }
+
+.card {
+  background: #ffffff;
+  border: 1px solid #d5dae5;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.center {
+  text-align: center;
+}
+
+fieldset {
+  border: 1px solid #d5dae5;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin: 0;
+}
+
