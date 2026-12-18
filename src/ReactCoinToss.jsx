@@ -44,6 +44,11 @@ export function ReactCoinToss({
    totalFlips,
    onToss,
    onReset,
-
+}) {
+    return (
+    <section className="card center">
+        
+    </section>
+    )
 
 })
