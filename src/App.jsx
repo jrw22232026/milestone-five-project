@@ -31,7 +31,7 @@ function App() {
 function handleTossCoin() {
   const sides = ['Heads', 'Tails'];
   const randomIndex = Math.floor(Math.random() * sides.length);
-  const result = side[randomIndex];
+  const result = sides[randomIndex];
 
       setCurrentSide(result);
 
