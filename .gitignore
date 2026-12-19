@@ -7,10 +7,16 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+#Pseudo Code: I'm adding these to ignore npm and vite-installed/output tools so that my files are smaller for my GitHub repo 
 node_modules
 dist
 dist-ssr
 *.local
+
+# Pseudo Code: I'm adding these .env files to hide sensitive information contained in the files from being publicly visible on GitHub
+.env
+.env.*
+!.env.example
 
 # Editor directories and files
 .vscode/*
