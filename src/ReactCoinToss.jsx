@@ -7,7 +7,7 @@ export function GameSetup({ selectedCall, onSelectCall }) {
         <section className="card">
             <h2>Game Setup</h2>
                <fieldset>
-                <legend>Choose Heada or Tails</legend>
+                <legend>Choose Heads or Tails</legend>
                 <div className="row">
                     <label>
                         <input
