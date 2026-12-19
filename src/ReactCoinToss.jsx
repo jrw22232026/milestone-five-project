@@ -26,6 +26,7 @@ export function GameSetup({ selectedCall, onSelectCall }) {
                           name="coin-call"
                           value="Tails"
                           checked={selectedCall === 'Tails'}
+                         onChange={() => onSelectCall('Tails')}
                           />
                           Tails
                     </label>
@@ -76,3 +77,4 @@ export function ReactCoinToss({
     </section>
     );
 }
+
