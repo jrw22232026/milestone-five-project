@@ -21,4 +21,4 @@ To implement accessibility standards, I've incorporated a responsive layout in l
    ```bash 
    npm Install
 
-To run/test/oreview the game, run the following terminal command: npm run dev
+To run/test/preview the game, run the following terminal command: npm run dev
